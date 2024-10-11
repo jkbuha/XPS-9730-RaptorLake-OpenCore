@@ -12,7 +12,7 @@
                     <key>Enabled</key>
                     <true/>
                     <key>Path</key>
-                    <string>SSDT-Dell_XPS9520_Alderlake.aml</string>
+                    <string>SSDT-Dell_XPS9730_Raptorlake.aml</string>
                 </dict>
                 <dict>
                     <key>Comment</key>
